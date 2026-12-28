@@ -13,7 +13,7 @@ const TOOL_LIST = [
   {
     name: "audit_edge_config",
     description:
-      "Deterministic pre-deploy NGINX, Caddyfile, vercel.json & netlify.toml firewall: catches off-by-slash alias path traversal, dynamic proxy_pass SSRF, wildcard+credentials CORS, exposed .env/.git, and unsafe CSP.",
+      "Deterministic pre-deploy NGINX, Caddyfile, vercel.json & netlify.toml firewall: catches off-by-slash alias path traversal, dynamic proxy_pass SSRF, wildcard+credentials CORS, exposed dotfiles, and unsafe CSP.",
     annotations: {
       title: "Edge Proxy & CORS/CSP Firewall",
       readOnlyHint: true,
