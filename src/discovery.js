@@ -187,6 +187,7 @@ export function buildOpenApiSpec(baseUrl = CANONICAL_URL) {
           summary: "Audit nginx.conf, vercel.json, netlify.toml or Caddyfile ($0.002 Base USDC)",
           "x-payment-info": {
             protocols: [{ x402: { network: "eip155:8453", asset: BASE_USDC_ADDRESS, amount: PRICING.auditConfigAtomic } }],
+            price: { mode: "fixed", amount: String(PRICING.auditConfigUsd), currency: "USD" },
           },
           requestBody: {
             required: true,
@@ -224,6 +225,7 @@ export function buildOpenApiSpec(baseUrl = CANONICAL_URL) {
           summary: "SSRF-safe live HTTPS edge config URL firewall ($0.003 Base USDC)",
           "x-payment-info": {
             protocols: [{ x402: { network: "eip155:8453", asset: BASE_USDC_ADDRESS, amount: PRICING.auditUrlAtomic } }],
+            price: { mode: "fixed", amount: String(PRICING.auditUrlUsd), currency: "USD" },
           },
           requestBody: {
             required: true,
@@ -254,6 +256,7 @@ export function buildOpenApiSpec(baseUrl = CANONICAL_URL) {
           summary: "Auto-harden nginx.conf, vercel.json, netlify.toml or Caddyfile ($0.003 Base USDC)",
           "x-payment-info": {
             protocols: [{ x402: { network: "eip155:8453", asset: BASE_USDC_ADDRESS, amount: PRICING.hardenAtomic } }],
+            price: { mode: "fixed", amount: String(PRICING.hardenUsd), currency: "USD" },
           },
           requestBody: {
             required: true,
@@ -291,6 +294,7 @@ export function buildOpenApiSpec(baseUrl = CANONICAL_URL) {
           summary: "Generate 5 calibrated edge security chaos fixtures ($0.002 Base USDC)",
           "x-payment-info": {
             protocols: [{ x402: { network: "eip155:8453", asset: BASE_USDC_ADDRESS, amount: PRICING.fixturesAtomic } }],
+            price: { mode: "fixed", amount: String(PRICING.fixturesUsd), currency: "USD" },
           },
           responses: {
             "200": {
