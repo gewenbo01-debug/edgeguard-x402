@@ -1,0 +1,34 @@
+{
+  "name": "edgeguard-x402",
+  "version": "1.0.0",
+  "description": "Deterministic sub-5ms NGINX, Caddy, Vercel & Netlify Reverse-Proxy, CORS, CSP & Off-by-Slash Security Firewall via x402 ($0.002 Base USDC), MCP & zero-network CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "edgeguard-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "nginx",
+    "caddyfile",
+    "vercel-json",
+    "netlify-toml",
+    "cors",
+    "csp",
+    "path-traversal",
+    "ssrf",
+    "ai-agent-tools",
+    "claude-code-hook",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}

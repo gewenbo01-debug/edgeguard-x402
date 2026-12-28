@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/edgeguard-x402",
+  "description": "NGINX, Caddy, Vercel & Netlify edge config, off-by-slash, SSRF & CORS/CSP security firewall ($0.002).",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/edgeguard-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://edgeguard.psyverse.fun/mcp"
+    }
+  ]
+}
