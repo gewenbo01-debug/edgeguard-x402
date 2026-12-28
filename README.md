@@ -1,5 +1,7 @@
 # EdgeGuard x402
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-edgeguard-x402-a895a703/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-edgeguard-x402-a895a703)
+
 Deterministic sub-5ms **NGINX, Caddyfile, Vercel (`vercel.json`) & Netlify (`netlify.toml` / `_headers`)** reverse-proxy, off-by-slash path traversal, SSRF & CORS/CSP security firewall via **x402 (`$0.002` Base USDC)**, **Streamable HTTP MCP**, and zero-network CLI.
 
 ## Links
